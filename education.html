@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education — Pavan Manikanta | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="education-page">
+  <section class="education-hero">
+    <!-- Subtle Curved Orange Accent Background -->
+    <div class="hero-bg-accent about-bg-accent" aria-hidden="true">
+      <svg viewBox="0 0 1440 810" preserveAspectRatio="none">
+        <path d="M 1180,0 C 1060,240 1040,540 1120,810 L 1440,810 L 1440,0 Z" fill="#ea6a33" />
+      </svg>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="index.html" class="logo">Port<span>folio</span></a>
+      <button class="menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="navDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Education Section -->
+    <main>
+      <section class="education-section" id="education" aria-labelledby="education-heading">
+        <div class="education-inner">
+          <header class="education-header">
+            <h1 id="education-heading" class="education-title">Education</h1>
+            <p class="education-subtitle">My academic journey so far</p>
+          </header>
+
+          <ol class="edu-timeline">
+            <!-- Entry 1 (Newest) -->
+            <li class="edu-item" data-edu-reveal>
+              <span class="edu-marker" aria-hidden="true">
+                <span class="edu-dot"></span>
+              </span>
+              <article class="edu-card" tabindex="0">
+                <div class="edu-card-top">
+                  <span class="edu-badge">Currently studying</span>
+                  <span class="edu-years">2025 - 2029</span>
+                </div>
+                <h2 class="edu-degree">B.Tech in Computer Science and Engineering (AI &amp; ML)</h2>
+                <p class="edu-institution">Godavari Global University</p>
+                <div class="edu-meta">
+                  <span class="edu-pill">CGPA: 8.8 (up to 2nd year)</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- Entry 2 -->
+            <li class="edu-item" data-edu-reveal>
+              <span class="edu-marker" aria-hidden="true">
+                <span class="edu-dot"></span>
+              </span>
+              <article class="edu-card" tabindex="0">
+                <h2 class="edu-degree">Intermediate (Class 12)</h2>
+                <p class="edu-institution">Sasi Junior College</p>
+                <div class="edu-meta">
+                  <span class="edu-pill">Score: 94%</span>
+                </div>
+              </article>
+            </li>
+
+            <!-- Entry 3 -->
+            <li class="edu-item" data-edu-reveal>
+              <span class="edu-marker" aria-hidden="true">
+                <span class="edu-dot"></span>
+              </span>
+              <article class="edu-card" tabindex="0">
+                <h2 class="edu-degree">SSC (Class 10)</h2>
+                <p class="edu-institution">SSEA</p>
+                <div class="edu-meta">
+                  <span class="edu-pill">Score: 83%</span>
+                </div>
+              </article>
+            </li>
+          </ol>
+
+          <div class="about-actions education-actions">
+            <a href="index.html" class="secondary-btn">BACK TO HOME</a>
+            <a href="about.html" class="secondary-btn">ABOUT ME</a>
+            <a href="project.html" class="cta-btn">
+              <span>PROJECTS</span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="logo">Port<span>folio</span></span>
+      <button class="close-btn" id="menuClose" type="button" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link">Home</a>
+      <a href="about.html" class="drawer-link">About</a>
+      <a href="education.html" class="drawer-link active">Education</a>
+      <a href="project.html" class="drawer-link">Projects</a>
+      <a href="resume.html" class="drawer-link">Resume</a>
+      <a href="contact.html" class="drawer-link">Contact</a>
+    </nav>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
