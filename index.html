@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — First Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <section class="hero" id="home">
+    <!-- Curved Orange Accent Background -->
+    <div class="hero-bg-accent" aria-hidden="true">
+      <svg viewBox="0 0 1440 810" preserveAspectRatio="none">
+        <path d="M 1015,0 C 835,235 795,525 875,810 L 1440,810 L 1440,0 Z" fill="#ea6a33" />
+      </svg>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="#home" class="logo">Port<span>folio</span></a>
+      <button class="menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="navDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="hero-container">
+      <div class="hero-text">
+        <p class="greeting">Hello,</p>
+        <h1 class="hero-name" style="color: #f17d0a;">I'm Pavan Manikanta</h1>
+        <p class="hero-role">
+          I Am FullStack/AI/ML Engineer</p>
+        <div class="hero-actions">
+          <a href="about.html" class="secondary-btn">
+            <span>ABOUT ME</span>
+          </a>
+          <a href="education.html" class="secondary-btn">
+            <span>EDUCATION</span>
+          </a>
+          <a href="project.html" class="secondary-btn">
+            <span>PROJECTS</span>
+          </a>
+          <a href="contact.html" class="cta-btn">
+            <span>GET IN TOUCH</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="resume.html" class="secondary-btn">
+            <span>RESUME</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Portrait Photo (uses transparent cutout generated from photo.jpg, with photo.jpg fallback) -->
+      <div class="hero-photo-wrap">
+        <img src="photo.png" onerror="this.onerror=null;this.src='photo.jpg';" alt="Portfolio Portrait"
+          class="hero-photo" />
+      </div>
+    </main>
+  </section>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="logo">Port<span>folio</span></span>
+      <button class="close-btn" id="menuClose" type="button" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link active">Home</a>
+      <a href="about.html" class="drawer-link">About</a>
+      <a href="education.html" class="drawer-link">Education</a>
+      <a href="project.html" class="drawer-link">Projects</a>
+      <a href="resume.html" class="drawer-link">Resume</a>
+      <a href="contact.html" class="drawer-link">Contact</a>
+    </nav>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
