@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Pavan Manikanta | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="projects-page">
+  <section class="projects-hero">
+    <!-- Subtle Curved Orange Accent Background -->
+    <div class="hero-bg-accent about-bg-accent" aria-hidden="true">
+      <svg viewBox="0 0 1440 810" preserveAspectRatio="none">
+        <path d="M 1180,0 C 1060,240 1040,540 1120,810 L 1440,810 L 1440,0 Z" fill="#ea6a33" />
+      </svg>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="index.html" class="logo">Port<span>folio</span></a>
+      <button class="menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="navDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Main Projects Content -->
+    <main class="projects-container">
+      <header class="projects-header">
+        <span class="about-eyebrow">FEATURED PROJECT</span>
+        <h1 class="about-title">My <span>Project</span></h1>
+      </header>
+
+      <article class="featured-project-card">
+        <div class="project-preview-wrap">
+          <span class="project-preview-badge">E-Commerce Web App</span>
+          <img src="jdi-garments-preview.jpg" alt="JDI Garments Clothing Store Website Screenshot"
+            class="project-preview-img" />
+        </div>
+
+        <div class="project-info-wrap">
+          <span class="project-index">01 &bull; CLOTHING STORE WEBSITE</span>
+          <h2 class="featured-project-title">JDI Garments &ndash; Clothing Store Website</h2>
+          <p class="featured-project-desc">
+            A modern online clothing store website designed to provide a smooth and user-friendly
+            shopping experience. Users can explore clothing collections, view product details, add
+            items to their cart, and proceed to checkout. The website features a clean design,
+            responsive layout, and easy navigation.
+          </p>
+
+          <div class="project-features">
+            <h3 class="features-heading">Key Features</h3>
+            <ul class="features-list">
+              <li>Modern and responsive UI.</li>
+              <li>Product browsing and shopping experience.</li>
+              <li>Product details and shopping cart.</li>
+              <li>Simple and user-friendly navigation.</li>
+              <li>Online shopping interface.</li>
+            </ul>
+          </div>
+
+          <div class="project-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Responsive UI</span>
+            <span class="skill-tag">Supabase</span>
+            <span class="skill-tag">github</span>
+          </div>
+
+          <div class="project-card-actions">
+            <a href="https://thepavan141.github.io/JDI-Garments/" target="_blank" rel="noopener noreferrer"
+              class="cta-btn">
+              <span>View Live Project</span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <div class="about-actions">
+        <a href="index.html" class="secondary-btn">BACK TO HOME</a>
+        <a href="education.html" class="secondary-btn">EDUCATION</a>
+        <a href="contact.html" class="secondary-btn">GET IN TOUCH</a>
+      </div>
+    </main>
+  </section>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="logo">Port<span>folio</span></span>
+      <button class="close-btn" id="menuClose" type="button" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link">Home</a>
+      <a href="about.html" class="drawer-link">About</a>
+      <a href="education.html" class="drawer-link">Education</a>
+      <a href="project.html" class="drawer-link active">Projects</a>
+      <a href="resume.html" class="drawer-link">Resume</a>
+      <a href="contact.html" class="drawer-link">Contact</a>
+    </nav>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
