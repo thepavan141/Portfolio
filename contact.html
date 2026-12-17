@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Let's Connect — Pavan Manikanta | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="contact-page">
+    <section class="contact-hero">
+        <!-- Subtle Curved Orange Ambient Accents -->
+        <div class="hero-bg-accent about-bg-accent" aria-hidden="true">
+            <svg viewBox="0 0 1440 810" preserveAspectRatio="none">
+                <path d="M 1180,0 C 1060,240 1040,540 1120,810 L 1440,810 L 1440,0 Z" fill="#ea6a33" />
+            </svg>
+        </div>
+        <div class="contact-glow-orb contact-glow-orb-1" aria-hidden="true"></div>
+        <div class="contact-glow-orb contact-glow-orb-2" aria-hidden="true"></div>
+
+        <!-- Sticky Navigation Bar -->
+        <header class="navbar sticky-nav">
+            <a href="index.html" class="logo">Port<span>folio</span></a>
+            <button class="menu-btn" id="menuToggle" type="button" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="navDrawer">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Main Contact Content -->
+        <main class="contact-container">
+            <!-- 1. Page Heading -->
+            <header class="contact-header">
+                <span class="contact-badge">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    AVAILABLE FOR OPPORTUNITIES
+                </span>
+                <h1 class="contact-title">Let's <span>Connect</span></h1>
+                <p class="contact-subtitle">
+                    Have an opportunity, project idea, or just want to connect? I'd love to hear from you.
+                </p>
+            </header>
+
+            <!-- 4. Special Sections (Three Audience Contact Options) -->
+            <section class="audience-grid" aria-label="Contact options by role">
+                <button type="button" class="glass-card audience-card" data-role="Recruiter"
+                    data-subject="Internship / Career Opportunity">
+                    <div class="audience-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <div class="audience-text">
+                        <h2>For Recruiters</h2>
+                        <p>Internship and career opportunities.</p>
+                    </div>
+                    <span class="audience-hint">Select &rarr;</span>
+                </button>
+
+                <button type="button" class="glass-card audience-card" data-role="Student"
+                    data-subject="Networking & Collaboration">
+                    <div class="audience-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <div class="audience-text">
+                        <h2>For Students</h2>
+                        <p>Learning, networking, and collaboration.</p>
+                    </div>
+                    <span class="audience-hint">Select &rarr;</span>
+                </button>
+
+                <button type="button" class="glass-card audience-card" data-role="Developer"
+                    data-subject="Technical Discussion / Project Collaboration">
+                    <div class="audience-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <div class="audience-text">
+                        <h2>For Developers</h2>
+                        <p>Technical discussions and project collaborations.</p>
+                    </div>
+                    <span class="audience-hint">Select &rarr;</span>
+                </button>
+            </section>
+
+            <!-- Main Two-Column Grid: Form + Contact Information -->
+            <div class="contact-layout">
+                <!-- 2. Contact Form -->
+                <section class="glass-card contact-form-card" aria-labelledby="formHeading">
+                    <h2 id="formHeading" class="card-heading">Send a <span>Message</span></h2>
+                    <form class="page-contact-form" id="pageContactForm" novalidate>
+                        <div class="form-row">
+                            <div class="field-group">
+                                <label for="fullName">Full Name <span class="req">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="e.g., Ananya Sharma"
+                                    required autocomplete="name" />
+                                <span class="field-error" id="fullNameError" role="alert"></span>
+                            </div>
+
+                            <div class="field-group">
+                                <label for="emailAddress">Email Address <span class="req">*</span></label>
+                                <input type="email" id="emailAddress" name="emailAddress" placeholder="you@company.com"
+                                    required autocomplete="email" />
+                                <span class="field-error" id="emailAddressError" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field-group">
+                                <label for="senderRole">Your Role <span class="req">*</span></label>
+                                <select id="senderRole" name="senderRole" required>
+                                    <option value="" disabled selected>Select your role</option>
+                                    <option value="Student">Student</option>
+                                    <option value="HR">HR</option>
+                                    <option value="Recruiter">Recruiter</option>
+                                    <option value="Developer">Developer</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <span class="field-error" id="senderRoleError" role="alert"></span>
+                            </div>
+
+                            <div class="field-group">
+                                <label for="messageSubject">Subject <span class="req">*</span></label>
+                                <input type="text" id="messageSubject" name="messageSubject"
+                                    placeholder="Internship, project, or collaboration" required />
+                                <span class="field-error" id="messageSubjectError" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="messageBody">Message <span class="req">*</span></label>
+                            <textarea id="messageBody" name="messageBody" rows="5"
+                                placeholder="Share details about the opportunity, project, or topic you'd like to discuss..."
+                                required></textarea>
+                            <span class="field-error" id="messageBodyError" role="alert"></span>
+                        </div>
+
+                        <div class="form-submit-row">
+                            <button type="submit" class="cta-btn send-message-btn" id="sendMessageBtn">
+                                <span class="btn-spinner" aria-hidden="true"></span>
+                                <span class="btn-label">Send Message</span>
+                                <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="form-feedback" id="pageFormStatus" role="status" aria-live="polite" hidden></div>
+                    </form>
+                </section>
+
+                <!-- 3. Contact Information -->
+                <aside class="glass-card contact-info-card" aria-labelledby="infoHeading">
+                    <h2 id="infoHeading" class="card-heading">Contact <span>Information</span></h2>
+                    <p class="info-intro">
+                        Prefer reaching out directly? Connect with me through email or explore my work across these
+                        platforms.
+                    </p>
+
+                    <ul class="contact-links-list">
+                        <li>
+                            <a href="mailto:pavanmanikanta@example.com" target="_blank" rel="noopener noreferrer"
+                                class="contact-info-link">
+                                <span class="info-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </span>
+                                <span class="info-meta">
+                                    <span class="info-label">Email</span>
+                                    <span class="info-value">yaragalapavan141@gmail.com</span>
+                                </span>
+                                <span class="info-external" aria-hidden="true">&nearr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://github.com/thepavan141" target="_blank" rel="noopener noreferrer"
+                                class="contact-info-link">
+                                <span class="info-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.91c.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                                    </svg>
+                                </span>
+                                <span class="info-meta">
+                                    <span class="info-label">GitHub</span>
+                                    <span class="info-value">github.com/thepavan141</span>
+                                </span>
+                                <span class="info-external" aria-hidden="true">&nearr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/pavan-manikanta-yaragala-695672380?utm_source=share_via&utm_content=profile&utm_medium=member_android/"
+                                target="_blank" rel="noopener noreferrer" class="contact-info-link">
+                                <span class="info-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                                    </svg>
+                                </span>
+                                <span class="info-meta">
+                                    <span class="info-label">LinkedIn</span>
+                                    <span class="info-value">Connect on LinkedIn</span>
+                                </span>
+                                <span class="info-external" aria-hidden="true">&nearr;</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html" target="_blank" rel="noopener noreferrer" class="contact-info-link">
+                                <span class="info-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <path
+                                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                        </path>
+                                    </svg>
+                                </span>
+                                <span class="info-meta">
+                                    <span class="info-label">Portfolio</span>
+                                    <span class="info-value">Pavan Manikanta Portfolio</span>
+                                </span>
+                                <span class="info-external" aria-hidden="true">&nearr;</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="info-note">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <p>Typically responds within 24 hours for internships, roles, and project collaborations.</p>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="about-actions">
+                <a href="index.html" class="secondary-btn">BACK TO HOME</a>
+                <a href="about.html" class="secondary-btn">ABOUT ME</a>
+                <a href="education.html" class="secondary-btn">EDUCATION</a>
+                <a href="project.html" class="secondary-btn">PROJECTS</a>
+            </div>
+        </main>
+    </section>
+
+    <!-- Slide-out Navigation Drawer -->
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+    <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <span class="logo">Port<span>folio</span></span>
+            <button class="close-btn" id="menuClose" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <nav class="drawer-links">
+            <a href="index.html" class="drawer-link">Home</a>
+            <a href="about.html" class="drawer-link">About</a>
+            <a href="education.html" class="drawer-link">Education</a>
+            <a href="project.html" class="drawer-link">Projects</a>
+            <a href="resume.html" class="drawer-link">Resume</a>
+            <a href="contact.html" class="drawer-link active">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- EmailJS Browser SDK (configure public IDs in script.js; never place private secrets in frontend code) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
