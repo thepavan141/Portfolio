@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Pavan Manikanta | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="resume-page">
+  <!-- Blurred Portfolio Backdrop (visible behind the resume document) -->
+  <div class="resume-bg-scene" aria-hidden="true">
+    <div class="hero-bg-accent">
+      <svg viewBox="0 0 1440 810" preserveAspectRatio="none">
+        <path d="M 1015,0 C 835,235 795,525 875,810 L 1440,810 L 1440,0 Z" fill="#ea6a33" />
+      </svg>
+    </div>
+  </div>
+  <div class="resume-blur-overlay" aria-hidden="true"></div>
+
+  <!-- Centered Resume Document Overlay (same tab) -->
+  <main class="resume-viewer-shell" role="main" aria-label="Resume Document">
+    <!-- Top Floating Action Bar -->
+    <div class="resume-toolbar">
+      <a href="index.html" class="secondary-btn resume-back-btn">
+        <span>&larr; BACK</span>
+      </a>
+      <a href="resume.pdf" download="Pavan_Manikanta_Resume.pdf" class="cta-btn resume-download-btn">
+        <span>DOWNLOAD RESUME</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Clean Resume Pages (no PDF viewer editing tools) -->
+    <div class="resume-pages-stack" id="resumePagesStack">
+      <img src="resume-page-1.png" alt="Pavan Manikanta Durga Prasad Resume - Page 1" class="resume-page-img" />
+      <img src="resume-page-2.png" alt="Pavan Manikanta Durga Prasad Resume - Page 2" class="resume-page-img" />
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
